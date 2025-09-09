@@ -1,0 +1,131 @@
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 28px 60px;
+  position: sticky;
+  top: 0;
+  background: #fff;
+  box-shadow: 0 2px 8px rgba(36,44,55,0.03);
+  z-index: 10;
+}
+
+.navbar a {
+  color: #242c37;
+  margin-left: 2.5rem;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 1.1rem;
+  transition: color 0.3s ease;
+}
+
+.navbar a:hover {
+  color: #1976d2;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+.logo {
+  font-weight: 700;
+  font-size: 1.6rem;
+  color: #1b1d23;
+  letter-spacing: 0.5px;
+}
+
+.hero {
+  text-align: center;
+  padding: 90px 30px 60px 30px;
+  background: #f5f6f7;
+}
+
+.hero h1 {
+  font-size: 2.6rem;
+  font-weight: 700;
+  color: #23282f;
+  margin-bottom: 24px;
+  letter-spacing: 0.5px;
+  line-height: 1.1;
+}
+
+.hero-desc {
+  font-size: 1.25rem;
+  margin-bottom: 40px;
+  line-height: 1.8;
+  color: #4a4d51;
+}
+
+.hero-features span {
+  margin: 0 20px;
+  font-size: 1.15rem;
+  color: #1d2342;
+  font-weight: 700;
+  transition: color 0.3s ease, text-decoration 0.3s ease;
+  cursor: pointer;
+}
+
+.hero-features span:hover {
+  color: #1976d2;
+  text-decoration: underline;
+}
+
+.quick-facts {
+  margin-top: 48px;
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: #23282f;
+}
+
+.quick-facts span {
+  display: block;
+  margin-top: 8px;
+  font-weight: 400;
+  color: #7c7e80;
+  font-size: 1.1rem;
+}
+
+/* Responsive adjustments */
+@media (max-width: 800px) {
+  .navbar {
+    padding: 18px 16px;
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .navbar-right {
+    flex-direction: column;
+    align-items: flex-start;
+    width: 100%;
+    margin-top: 12px;
+  }
+
+  .navbar-right a {
+    margin-left: 0;
+    margin-bottom: 10px;
+    font-size: 1.1rem;
+  }
+
+  .hero {
+    padding: 60px 16px 40px 16px;
+  }
+
+  .hero h1 {
+    font-size: 2.2rem;
+  }
+
+  .hero-desc {
+    font-size: 1.1rem;
+  }
+
+  .hero-features span {
+    display: block;
+    margin: 10px 0;
+  }
+
+  .quick-facts {
+    font-size: 1.15rem;
+  }
+
+  .quick-facts span {
+    font-size: 1rem;
+  }
+}
